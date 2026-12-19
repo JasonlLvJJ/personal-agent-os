@@ -1,0 +1,16 @@
+{
+  "name": "personal-agent-os",
+  "version": "0.2.0",
+  "description": "Deterministic multi-agent orchestration with human approval and cost controls.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "exports": "./src/index.mjs",
+  "scripts": {
+    "demo": "node examples/demo.mjs",
+    "test": "node --test",
+    "demo:interactive": "node examples/interactive-demo.mjs"
+  }
+}
